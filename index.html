@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Text-Properties</title>
+    <style>
+        h1 {
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            /* "text-decoration-color: aqua ,,etc" will only work if we use "text-decoration:underline" otherwise it will not work. */
+            text-decoration: underline;
+            text-decoration-color: rgb(84, 201, 109);
+            /* text-decoration-style: dotted;  THis is undeline styles.*/
+            text-decoration-thickness: 8px;
+            /* "text-indent: 30px;" This property is used for give some space to heading or a paragraph from to the right side of a website. */
+            text-indent: 50px;
+        }
+
+        p {
+            text-align: center;
+            /* font-family: "Poppins", sans-serif; */
+            font-family: 'Times New Roman', Times, serif;
+            /* text-transform: capitalize; */
+            /* letter-spacing: 3px; */
+            /* line-height:1.5; */
+            /* font-style:oblique;
+            font-weight: 900;
+            text-decoration: underline; */
+        }
+
+        .a {
+            border: 3px solid salmon;
+            font-size: 30px;
+            /* So the 2 properties are used with together [text-overflow: ; will work only if we use width ] because text-overflow: ; is show its work if we can setted a width. */
+            width: 120px;
+            /* break all will break the word into a second line eg "Mercedes" if width is eg 20px and Mercedes is not come in a line so the break property will break the Mercedes, "Mer" in upperline and "cedes" in a step down line.   
+            word-break: break-all; */
+            text-overflow: ellipsis;
+            overflow: hidden;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>About Fonts</h1>
+    <p>Its all about a Fonts Properties of CSS.</p>
+
+    <p class="a">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit error aperiam distinctio? Enim optio
+        nihil quam consequuntur magnam. Veniam est odio quae ratione. Eos quisquam, quis non perspiciatis iure
+        distinctio rerum ad.
+    </p>
+
+
+</body>
+
+
+
+</html>

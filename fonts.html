@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Fonts Styles.</title>
+
+    <!-- This is a link method for using a goole font. Apply on h1. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- if we use font from google.com so there are 2 ways of use them. { 1st is import and 2nd is link }. -->
+
+    <!-- 1st one...
+            If someone use import method so copy the link of that font and paste in style tag in html head. And then also write its link of font into the respective  {p, heading etc}. Like this ! h1 {font-family:"Poppins", sans-serif; }
+            2nd one...
+            font-family: "Dancing Script", cursive;
+            If someone use link method so copy the entire link of that font and paste in head of the html document only paste in head "not head than in style" otherwise it will not work. Like this ! p { font-family: "Dancing Script", cursive; }
+ */ -->
+
+
+    <style>
+        /* This is a import method for using a google font. Apply on p. */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+        body{
+            background-color:rgb(87, 5, 57);
+        }
+        h1 {
+            text-align: center;
+            font-family: "Poppins", sans-serif;
+            color:gold;
+        }
+
+        p {
+            font-family: "Dancing Script", cursive;
+            font-weight: bolder;
+            font-size: larger;
+            color:deeppink;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <h1>This lecture is about a CSS Fonts.</h1>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, fugiat temporibus repudiandae voluptatem quam nesciunt velit quod magnam ad accusamus, id eligendi pariatur officia laudantium fuga facere tempore accusantium non rerum nemo eos quia!</p>
+</body>
+
+</html>
